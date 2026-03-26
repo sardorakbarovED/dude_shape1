@@ -1,0 +1,154 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Onest:wght@100..900&display=swap");
+
+:root {
+    --white: #FFFFFF;
+    --black: #161616;
+    --gray: #556275;
+    --green: #244D4D;
+    --red: #000000;
+    --yellow: #FFB624;
+    --gray2: #919090;
+    --footerbg: #305F64;
+    --black: #383738;
+    --green2: #154444;
+
+    --transition: 0.3s all ease;
+
+    --padding: 20px;
+    --border-radius: 20px;
+    --fs-title: 56px;
+    --fs-content: 20px;
+    --fs-subtitle: 20px;
+    --fs-text: 18px;
+}
+
+@media only screen and (max-width: 1199px) {
+    :root {
+        --fs-title: 42px;
+        --fs-content: 17px;
+        --fs-subtitle: 18px;
+        --fs-text: 16px;
+    }
+}
+
+@media only screen and (max-width: 991px) {
+    :root {
+        --fs-title: 28px;
+        --fs-content: 14px;
+        --fs-subtitle: 16px;
+        --fs-text: 14px;
+    }
+}
+
+@media only screen and (max-width: 767px) {
+    :root {
+        --fs-title: 36px;
+        --fs-content: 16px;
+        --fs-subtitle: 15px;
+        --fs-text: 13px;
+    }
+}
+
+@media only screen and (max-width: 575px) {
+    :root {
+        --padding: 16px;
+        --fs-title: 36px;
+        --fs-content: 16px;
+        --fs-subtitle: 16px;
+        --fs-text: 14px;
+    }
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    outline: none;
+    box-sizing: border-box;
+    user-select: none;
+}
+
+html,
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: "Montserrat", sans-serif;
+    background-color: var(--white);
+    scroll-behavior: smooth;
+}
+
+::-webkit-scrollbar {
+    width: 0.5rem;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--gray);
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: var(--black);
+    border-radius: 1rem;
+}
+
+input {
+    padding-left: 10px;
+}
+
+button {
+    border: transparent;
+    cursor: pointer;
+}
+
+a {
+    text-decoration: none;
+    /* white-space: nowrap; */
+}
+
+ul {
+    padding-left: 0;
+    margin-bottom: 0;
+}
+
+li {
+    list-style-type: none;
+}
+
+img {
+    pointer-events: none;
+}
+
+.container {
+    width: 1320px;
+    margin: 0 auto;
+    padding: 0 12px;
+}
+
+@media (max-width: 1399px) {
+    .container {
+        width: 1140px;
+    }
+}
+
+@media (max-width: 1199px) {
+    .container {
+        width: 960px;
+    }
+}
+
+@media (max-width: 991px) {
+    .container {
+        width: 720px;
+    }
+}
+
+@media (max-width: 767px) {
+    .container {
+        width: 540px;
+    }
+}
+
+@media (max-width: 575px) {
+    .container {
+        width: 100%;
+    }
+}
